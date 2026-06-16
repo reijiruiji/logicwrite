@@ -1,0 +1,27 @@
+{
+  "name": "logicwrite",
+  "version": "1.0.0",
+  "description": "LogicWrite — 論理整理＋翻訳",
+  "type": "module",
+  "scripts": {
+    "server": "node server.js",
+    "server:dev": "node --watch server.js",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.52.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "stripe": "^14.7.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  }
+}
